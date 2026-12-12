@@ -1,0 +1,14 @@
+contract Counter {
+  event Changed;
+
+  fn add(value: int) permission public {
+	state count += value;
+	emit Changed(value);
+    return;
+  }
+
+  fn set(value: int) {
+    state count = value;
+    return;
+  }
+}

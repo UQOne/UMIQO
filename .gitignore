@@ -1,0 +1,17 @@
+/*
+!/.dockerignore
+!/.gitattributes
+!/.gitignore
+!/LICENSE
+!/README.md
+!/go.mod
+!/go.sum
+!/build/
+!/cmd/
+!/pkg/
+!/third_party/
+
+*.test
+*.prof
+*.log
+coverage.out

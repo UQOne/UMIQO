@@ -1,0 +1,9 @@
+**
+!go.mod
+!go.sum
+!build/linux/build.sh
+!build/linux/start.sh
+!cmd/umiqo/*.go
+!pkg/**/*.go
+!pkg/logix/contracts/counter.logix
+!pkg/logix/apps/standards/UMIQ543.logix
